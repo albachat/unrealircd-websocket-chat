@@ -24,11 +24,11 @@ SiSrv WebSocket Chat is a web-based IRC client that allows users to connect dire
 
 | Setting | Value |
 |---|---|
-| IRC Server | web.zemra.org |
+| IRC Server | irc.sisrv.net |
 | Connection | WSS |
 | Port | 8000 |
 | Network | SiSrv |
-| Default Channel | #sisrv |
+| Default Channel | #SiSrv |
 
 ## Technologies Used
 
